@@ -1,0 +1,6 @@
+{
+  "name": "BloxPoints",
+  "description": "Safe daily quizzes and mini-games that reward virtual in-app points with a clean Material Design 3 interface. Does not generate real Robux.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

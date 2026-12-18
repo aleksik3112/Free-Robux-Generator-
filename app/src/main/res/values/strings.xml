@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">BloxPoints</string>
+    <string name="safe_mode_badge">Virtual Points Only</string>
+    <string name="safe_disclaimer_title">How BloxPoints Works Safely</string>
+    <string name="safe_disclaimer_body">BloxPoints is a safe, fan-made quiz and mini-game arcade that awards virtual in-app points for fun and cosmetic unlocks inside this app.\n\n• Does NOT generate or transfer real Robux\n• Never asks for your Roblox password or cookies\n• Progress is saved locally on this device</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_quizzes">Quizzes</string>
+    <string name="nav_arcade">Arcade</string>
+    <string name="nav_vault">Vault</string>
+    <string name="action_got_it">Got it</string>
+    <string name="action_play_now">Play now</string>
+    <string name="action_start_quiz">Start quiz</string>
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_reset">Reset</string>
+</resources>
